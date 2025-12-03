@@ -1,0 +1,1 @@
+Hello, world! This is a test file for RLE compression. It contains repeated characters like aaaaaa, bbbbbb, ccccccc, and mixed data like abcabcabc.
